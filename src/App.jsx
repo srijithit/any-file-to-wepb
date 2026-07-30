@@ -206,6 +206,19 @@ export default function App() {
         </div>
       </main>
 
+      {/* Footer */}
+      <footer className="footer">
+        <span>Designed & Developed by</span>
+        <a 
+          href="https://srijith.vercel.app/" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          className="footer-link"
+        >
+          Srijith
+        </a>
+      </footer>
+
       {activeCompareItem && (
         <CompareModal 
           item={activeCompareItem} 
@@ -216,3 +229,4 @@ export default function App() {
     </div>
   );
 }
+
